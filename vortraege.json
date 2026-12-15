@@ -1,0 +1,560 @@
+[
+ {
+  "playlist_nr": 1,
+  "titel": "｜ ｜                          الدرس (1)",
+  "video_id": "nkLbw8kgBao",
+  "dauer_s": 5094,
+  "datei": "vortraege/001-1.md",
+  "rohdaten": "rohdaten/001-1.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 2,
+  "titel": "الدرس (2)",
+  "video_id": "gLDBlgZ04Xw",
+  "dauer_s": 5151,
+  "datei": "vortraege/002-2.md",
+  "rohdaten": "rohdaten/002-2.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 3,
+  "titel": "الدرس (3)",
+  "video_id": "CSQfn0_M5EQ",
+  "dauer_s": 4996,
+  "datei": "vortraege/003-3.md",
+  "rohdaten": "rohdaten/003-3.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 4,
+  "titel": "الدرس (4)",
+  "video_id": "jPmF9IUs6LA",
+  "dauer_s": 5326,
+  "datei": "vortraege/004-4.md",
+  "rohdaten": "rohdaten/004-4.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 5,
+  "titel": "الدرس (5)",
+  "video_id": "aT1F0PNZGCA",
+  "dauer_s": 5360,
+  "datei": "vortraege/005-5.md",
+  "rohdaten": "rohdaten/005-5.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 6,
+  "titel": "الدرس(6)",
+  "video_id": "SuPOvl7Q2So",
+  "dauer_s": 5776,
+  "datei": "vortraege/006-6.md",
+  "rohdaten": "rohdaten/006-6.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 7,
+  "titel": "الدرس (7)",
+  "video_id": "8o3R2iWL1X8",
+  "dauer_s": 5951,
+  "datei": "vortraege/007-7.md",
+  "rohdaten": "rohdaten/007-7.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 8,
+  "titel": "الدرس (8)",
+  "video_id": "zwFhBLXCn0k",
+  "dauer_s": 4980,
+  "datei": "vortraege/008-8.md",
+  "rohdaten": "rohdaten/008-8.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 9,
+  "titel": "الدرس (9)",
+  "video_id": "Q_lZo5lYV-s",
+  "dauer_s": 5194,
+  "datei": "vortraege/009-9.md",
+  "rohdaten": "rohdaten/009-9.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 10,
+  "titel": "الدرس(10)",
+  "video_id": "5Pno23_zv9A",
+  "dauer_s": 5083,
+  "datei": "vortraege/010-10.md",
+  "rohdaten": "rohdaten/010-10.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 11,
+  "titel": "الدرس(11)",
+  "video_id": "PoGIMZbjb9c",
+  "dauer_s": 5651,
+  "datei": "vortraege/011-11.md",
+  "rohdaten": "rohdaten/011-11.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 12,
+  "titel": "الدرس (12)",
+  "video_id": "xeNk4hVeSmU",
+  "dauer_s": 5093,
+  "datei": "vortraege/012-12.md",
+  "rohdaten": "rohdaten/012-12.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 13,
+  "titel": "الدرس(13)",
+  "video_id": "I-WvMjH99K4",
+  "dauer_s": 6861,
+  "datei": "vortraege/013-13.md",
+  "rohdaten": "rohdaten/013-13.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 14,
+  "titel": "الدرس (14)",
+  "video_id": "dPYG1MSr1gs",
+  "dauer_s": 3252,
+  "datei": "vortraege/014-14.md",
+  "rohdaten": "rohdaten/014-14.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 15,
+  "titel": "الدرس (15)",
+  "video_id": "rychRpjbGI8",
+  "dauer_s": 5750,
+  "datei": "vortraege/015-15.md",
+  "rohdaten": "rohdaten/015-15.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 16,
+  "titel": "الدرس (16)",
+  "video_id": "3-9bfwN__Ck",
+  "dauer_s": 3427,
+  "datei": "vortraege/016-16.md",
+  "rohdaten": "rohdaten/016-16.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 17,
+  "titel": "الدرس (17)",
+  "video_id": "QYpci1AMEoU",
+  "dauer_s": 7327,
+  "datei": "vortraege/017-17.md",
+  "rohdaten": "rohdaten/017-17.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 18,
+  "titel": "الدرس (18)",
+  "video_id": "7SkEMnYWR5s",
+  "dauer_s": 2747,
+  "datei": "vortraege/018-18.md",
+  "rohdaten": "rohdaten/018-18.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 19,
+  "titel": "الدرس (19)",
+  "video_id": "zW8vI7NfBsI",
+  "dauer_s": 4158,
+  "datei": "vortraege/019-19.md",
+  "rohdaten": "rohdaten/019-19.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 20,
+  "titel": "الدرس (20)",
+  "video_id": "81uCFAcJBYA",
+  "dauer_s": 4057,
+  "datei": "vortraege/020-20.md",
+  "rohdaten": "rohdaten/020-20.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 21,
+  "titel": "الدرس (21)",
+  "video_id": "5XPcMShfoyA",
+  "dauer_s": 4298,
+  "datei": "vortraege/021-21.md",
+  "rohdaten": "rohdaten/021-21.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 22,
+  "titel": "الدرس (22)",
+  "video_id": "seiWuLIS-c8",
+  "dauer_s": 6303,
+  "datei": "vortraege/022-22.md",
+  "rohdaten": "rohdaten/022-22.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 23,
+  "titel": "الدرس(23)",
+  "video_id": "CGu9Y0XkxfU",
+  "dauer_s": 5731,
+  "datei": "vortraege/023-23.md",
+  "rohdaten": "rohdaten/023-23.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 24,
+  "titel": "الدرس (24)",
+  "video_id": "ZuJcC-8f5JE",
+  "dauer_s": 2403,
+  "datei": "vortraege/024-24.md",
+  "rohdaten": "rohdaten/024-24.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 25,
+  "titel": "الدرس (25)",
+  "video_id": "Lvfvc6NK3Zg",
+  "dauer_s": 4873,
+  "datei": "vortraege/025-25.md",
+  "rohdaten": "rohdaten/025-25.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 26,
+  "titel": "الدرس (26)",
+  "video_id": "SFkyEjQJgis",
+  "dauer_s": 4401,
+  "datei": "vortraege/026-26.md",
+  "rohdaten": "rohdaten/026-26.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 27,
+  "titel": "الدرس (27)",
+  "video_id": "91WD5i0212c",
+  "dauer_s": 3033,
+  "datei": "vortraege/027-27.md",
+  "rohdaten": "rohdaten/027-27.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 28,
+  "titel": "الدرس (28)",
+  "video_id": "NxDYGApVgcg",
+  "dauer_s": 4312,
+  "datei": "vortraege/028-28.md",
+  "rohdaten": "rohdaten/028-28.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 29,
+  "titel": "الدرس (29)",
+  "video_id": "M1eElMvZEAA",
+  "dauer_s": 3780,
+  "datei": "vortraege/029-29.md",
+  "rohdaten": "rohdaten/029-29.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 30,
+  "titel": "الدرس (30)",
+  "video_id": "kiShCllXd-o",
+  "dauer_s": 3985,
+  "datei": "vortraege/030-30.md",
+  "rohdaten": "rohdaten/030-30.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 31,
+  "titel": "الدرس (31)",
+  "video_id": "OFMLI0DIKTk",
+  "dauer_s": 5474,
+  "datei": "vortraege/031-31.md",
+  "rohdaten": "rohdaten/031-31.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 32,
+  "titel": "الدرس (32)",
+  "video_id": "OZPrEYi7OQc",
+  "dauer_s": 3141,
+  "datei": "vortraege/032-32.md",
+  "rohdaten": "rohdaten/032-32.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 33,
+  "titel": "الدرس (33)",
+  "video_id": "YNyn5E1r11M",
+  "dauer_s": 2490,
+  "datei": "vortraege/033-33.md",
+  "rohdaten": "rohdaten/033-33.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 34,
+  "titel": "الدرس (34)",
+  "video_id": "5vifL68JTWk",
+  "dauer_s": 4283,
+  "datei": "vortraege/034-34.md",
+  "rohdaten": "rohdaten/034-34.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 35,
+  "titel": "الدرس (35)",
+  "video_id": "kApmLiNDoYo",
+  "dauer_s": 3744,
+  "datei": "vortraege/035-35.md",
+  "rohdaten": "rohdaten/035-35.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 36,
+  "titel": "الدرس (36)",
+  "video_id": "eaUYXj7gIYQ",
+  "dauer_s": 3202,
+  "datei": "vortraege/036-36.md",
+  "rohdaten": "rohdaten/036-36.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 37,
+  "titel": "الدرس (37)",
+  "video_id": "ntqKKNlhjz8",
+  "dauer_s": 4986,
+  "datei": "vortraege/037-37.md",
+  "rohdaten": "rohdaten/037-37.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 38,
+  "titel": "الدرس (38)",
+  "video_id": "2nx9EvNLl3E",
+  "dauer_s": 2448,
+  "datei": "vortraege/038-38.md",
+  "rohdaten": "rohdaten/038-38.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 39,
+  "titel": "الدرس (39)",
+  "video_id": "5yreUT5-bJA",
+  "dauer_s": 2266,
+  "datei": "vortraege/039-39.md",
+  "rohdaten": "rohdaten/039-39.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 40,
+  "titel": "الدرس (40)",
+  "video_id": "eM8OMGQMsdI",
+  "dauer_s": 4937,
+  "datei": "vortraege/040-40.md",
+  "rohdaten": "rohdaten/040-40.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 41,
+  "titel": "الدرس (41)",
+  "video_id": "nZFZQVimf0Q",
+  "dauer_s": 3340,
+  "datei": "vortraege/041-41.md",
+  "rohdaten": "rohdaten/041-41.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 42,
+  "titel": "الدرس (42)",
+  "video_id": "mXA9R4tHIoU",
+  "dauer_s": 2283,
+  "datei": "vortraege/042-42.md",
+  "rohdaten": "rohdaten/042-42.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 43,
+  "titel": "الدرس (43)",
+  "video_id": "3elx-ykhvvs",
+  "dauer_s": 3941,
+  "datei": "vortraege/043-43.md",
+  "rohdaten": "rohdaten/043-43.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 44,
+  "titel": "الدرس ( 45)",
+  "video_id": "3iMOII8mWss",
+  "dauer_s": 3507,
+  "datei": "vortraege/044-45.md",
+  "rohdaten": "rohdaten/044-45.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 45,
+  "titel": "الدرس (46)",
+  "video_id": "OjysBiPN0YA",
+  "dauer_s": 3984,
+  "datei": "vortraege/045-46.md",
+  "rohdaten": "rohdaten/045-46.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 46,
+  "titel": "الدرس (47)",
+  "video_id": "Gx7Az2YBJYE",
+  "dauer_s": 2981,
+  "datei": "vortraege/046-47.md",
+  "rohdaten": "rohdaten/046-47.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 47,
+  "titel": "الدرس (48)",
+  "video_id": "TFnmC113uFk",
+  "dauer_s": 2659,
+  "datei": "vortraege/047-48.md",
+  "rohdaten": "rohdaten/047-48.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 48,
+  "titel": "الدرس (49)",
+  "video_id": "xS4hlqum3vU",
+  "dauer_s": 2326,
+  "datei": "vortraege/048-49.md",
+  "rohdaten": "rohdaten/048-49.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 49,
+  "titel": "الدرس (50)",
+  "video_id": "n-vGNnMvh3E",
+  "dauer_s": 2634,
+  "datei": "vortraege/049-50.md",
+  "rohdaten": "rohdaten/049-50.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 50,
+  "titel": "الدرس (51)",
+  "video_id": "bCEfcsuv1bY",
+  "dauer_s": 1969,
+  "datei": "vortraege/050-51.md",
+  "rohdaten": "rohdaten/050-51.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 51,
+  "titel": "الدرس (52)",
+  "video_id": "9jjs_bVKLv4",
+  "dauer_s": 3137,
+  "datei": "vortraege/051-52.md",
+  "rohdaten": "rohdaten/051-52.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 52,
+  "titel": "الدرس (53)",
+  "video_id": "hSCo06V74bw",
+  "dauer_s": 2165,
+  "datei": "vortraege/052-53.md",
+  "rohdaten": "rohdaten/052-53.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 53,
+  "titel": "الدرس (54)",
+  "video_id": "lCIudSIP9JQ",
+  "dauer_s": 2538,
+  "datei": "vortraege/053-54.md",
+  "rohdaten": "rohdaten/053-54.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 54,
+  "titel": "الدرس (55)",
+  "video_id": "iDwZ-_DC_rU",
+  "dauer_s": 1992,
+  "datei": "vortraege/054-55.md",
+  "rohdaten": "rohdaten/054-55.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 55,
+  "titel": "الدرس(56)",
+  "video_id": "tR3Va6xL36g",
+  "dauer_s": 3016,
+  "datei": "vortraege/055-56.md",
+  "rohdaten": "rohdaten/055-56.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 56,
+  "titel": "الدرس(57)",
+  "video_id": "-zO72NclqcA",
+  "dauer_s": 2063,
+  "datei": "vortraege/056-57.md",
+  "rohdaten": "rohdaten/056-57.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 57,
+  "titel": "الدرس (58)",
+  "video_id": "CGUsvrof2Cs",
+  "dauer_s": 3034,
+  "datei": "vortraege/057-58.md",
+  "rohdaten": "rohdaten/057-58.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 58,
+  "titel": "الدرس (59)",
+  "video_id": "VN_-jbNWnmc",
+  "dauer_s": 2591,
+  "datei": "vortraege/058-59.md",
+  "rohdaten": "rohdaten/058-59.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 59,
+  "titel": "الدرس (60)",
+  "video_id": "WLGAExVl0Jo",
+  "dauer_s": 2377,
+  "datei": "vortraege/059-60.md",
+  "rohdaten": "rohdaten/059-60.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 60,
+  "titel": "｜ ｜  البيوع (1) ｜ الدرس (61)",
+  "video_id": "62PjJgfNh_4",
+  "dauer_s": 3176,
+  "datei": "vortraege/060-1-61.md",
+  "rohdaten": "rohdaten/060-1-61.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 61,
+  "titel": "｜ ｜ البيوع (2) ｜ الدرس (62)",
+  "video_id": "EhEtJCgnGz0",
+  "dauer_s": 2743,
+  "datei": "vortraege/061-2-62.md",
+  "rohdaten": "rohdaten/061-2-62.json",
+  "sammeldatei": "lesen/061-062.md"
+ },
+ {
+  "playlist_nr": 62,
+  "titel": "｜ ｜  البيوع (3) ｜ الدرس (63)",
+  "video_id": "6vjV5o4XEvs",
+  "dauer_s": 3198,
+  "datei": "vortraege/062-3-63.md",
+  "rohdaten": "rohdaten/062-3-63.json",
+  "sammeldatei": "lesen/061-062.md"
+ }
+]
